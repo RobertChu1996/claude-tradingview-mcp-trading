@@ -1,6 +1,6 @@
 {
   "reportDate": "2026-11-29",
-  "generatedAt": "2026-11-29T11:45:39.741Z",
+  "generatedAt": "2026-11-29T12:01:01.684Z",
   "balance": {
     "totalEq": 81.921,
     "availBal": 81.921,
@@ -59,12 +59,12 @@
         "totalPnl": "16.8400"
       },
       "balance": {
-        "totalEq": 210.3351,
-        "availBal": 169.9333,
-        "frozenBal": 40.4018
+        "totalEq": 210.0375,
+        "availBal": 143.1362,
+        "frozenBal": 66.9013
       },
-      "totalUnrealizedPnl": 11.6,
-      "returnPct": 5.17,
+      "totalUnrealizedPnl": 11.35,
+      "returnPct": 5.02,
       "baseUsd": 200,
       "openPositions": [
         {
@@ -75,21 +75,21 @@
           "tp": 57.80999999999999,
           "qty": 0.2814519192828542,
           "since": "2026-11-10T15:45",
-          "currentPrice": 70.32,
-          "unrealizedPct": 14.1,
-          "unrealizedPnl": 3.23
+          "currentPrice": 70.37,
+          "unrealizedPct": 14.04,
+          "unrealizedPnl": 3.22
         },
         {
           "symbol": "AAVEUSDT",
           "side": "short",
           "entry": 114.095,
-          "sl": 110.71,
+          "sl": 110.14,
           "tp": 68.91000000000001,
           "qty": 0.16673241570809366,
           "since": "2026-11-12T12:00",
-          "currentPrice": 90.41,
-          "unrealizedPct": 20.76,
-          "unrealizedPnl": 3.79
+          "currentPrice": 90.7,
+          "unrealizedPct": 20.5,
+          "unrealizedPnl": 3.74
         },
         {
           "symbol": "ALGOUSDT",
@@ -99,9 +99,9 @@
           "tp": 0.06072000000000001,
           "qty": 277.84652375162113,
           "since": "2026-11-12T12:00",
-          "currentPrice": 0.07622,
-          "unrealizedPct": 13.24,
-          "unrealizedPnl": 3.14
+          "currentPrice": 0.07675,
+          "unrealizedPct": 12.64,
+          "unrealizedPnl": 3
         },
         {
           "symbol": "ATOMUSDT",
@@ -111,9 +111,21 @@
           "tp": 0.754,
           "qty": 18.601704118024305,
           "since": "2026-11-20T16:00",
-          "currentPrice": 1.131,
-          "unrealizedPct": 6.61,
-          "unrealizedPnl": 1.44
+          "currentPrice": 1.134,
+          "unrealizedPct": 6.36,
+          "unrealizedPnl": 1.39
+        },
+        {
+          "symbol": "TRXUSDT",
+          "side": "short",
+          "entry": 0.2973,
+          "sl": 0.31301,
+          "tp": 0.26759000000000005,
+          "qty": 277.22690660249435,
+          "since": "2026-11-29T12:00",
+          "currentPrice": 0.2973,
+          "unrealizedPct": 0,
+          "unrealizedPnl": 0
         }
       ]
     }
