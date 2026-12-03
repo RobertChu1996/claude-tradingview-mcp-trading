@@ -31,21 +31,6 @@
       "tpRatioApplied": 2
     },
     {
-      "symbol": "ALGOUSDT",
-      "side": "short",
-      "entryPrice": 0.08785,
-      "initialSL": 0.10155,
-      "currentSL": 0.0879,
-      "tp": 0.06072000000000001,
-      "quantity": 277.84652375162113,
-      "entryTime": 1794484849485,
-      "orderId": "4093052002187546624",
-      "algoId": "4093052010354237440",
-      "sizeUSD": 23.7195,
-      "signalEntry": 0.08794,
-      "tpRatioApplied": 2
-    },
-    {
       "symbol": "ATOMUSDT",
       "side": "short",
       "entryPrice": 1.211,
@@ -91,6 +76,22 @@
       "algoId": "4153449895666593793",
       "sizeUSD": 22.0704,
       "signalEntry": 0.11643
+    },
+    {
+      "symbol": "CRVUSDT",
+      "side": "short",
+      "entryPrice": 0.1637,
+      "initialSL": 0.1987,
+      "currentSL": 0.1987,
+      "tp": 0.09370000000000006,
+      "quantity": 119.87333068934895,
+      "entryTime": 1796285729542,
+      "tpRatioApplied": 2,
+      "marginPct": 0.0018326206475259297,
+      "orderId": "4153479515103244289",
+      "algoId": "4153479527317057537",
+      "sizeUSD": 19.4803,
+      "signalEntry": 0.1637
     }
   ],
   "closed": [
@@ -195,6 +196,24 @@
       "exitTime": 1795824817983,
       "exitPrice": 45.37,
       "pnl": 1.4867395786682438
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "side": "short",
+      "entryPrice": 0.08785,
+      "initialSL": 0.10155,
+      "currentSL": 0.0879,
+      "tp": 0.06072000000000001,
+      "quantity": 277.84652375162113,
+      "entryTime": 1794484849485,
+      "orderId": "4093052002187546624",
+      "algoId": "4093052010354237440",
+      "sizeUSD": 23.7195,
+      "signalEntry": 0.08794,
+      "tpRatioApplied": 2,
+      "exitTime": 1796285029104,
+      "exitPrice": 0.08791,
+      "pnl": -0.1289816371100282
     }
   ],
   "cooldown": {
@@ -219,6 +238,7 @@
     "TRXUSDT": 1793405728828,
     "POLUSDT": 1794325535470,
     "LINKUSDT": 1795747528233,
-    "LTCUSDT": 1795824927811
+    "LTCUSDT": 1795824927811,
+    "ALGOUSDT": 1796285729542
   }
 }
