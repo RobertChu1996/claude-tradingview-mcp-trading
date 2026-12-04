@@ -1,6 +1,6 @@
 {
-  "reportDate": "2026-12-03",
-  "generatedAt": "2026-12-03T23:45:45.177Z",
+  "reportDate": "2026-12-04",
+  "generatedAt": "2026-12-04T00:01:00.172Z",
   "balance": {
     "totalEq": 81.921,
     "availBal": 81.921,
@@ -45,11 +45,11 @@
         "totalPnl": "-2.0000"
       },
       "today": {
-        "trades": 1,
+        "trades": 0,
         "wins": 0,
-        "losses": 1,
-        "winRate": "0.0%",
-        "totalPnl": "-0.1300"
+        "losses": 0,
+        "winRate": "N/A",
+        "totalPnl": "0.0000"
       },
       "paperRecord": {
         "trades": 12,
@@ -59,12 +59,12 @@
         "totalPnl": "16.8400"
       },
       "balance": {
-        "totalEq": 210.9674,
+        "totalEq": 211.1894,
         "availBal": 137.0546,
-        "frozenBal": 73.9129
+        "frozenBal": 74.1348
       },
-      "totalUnrealizedPnl": 12.51,
-      "returnPct": 5.48,
+      "totalUnrealizedPnl": 12.73,
+      "returnPct": 5.59,
       "baseUsd": 200,
       "openPositions": [
         {
@@ -75,9 +75,9 @@
           "tp": 57.80999999999999,
           "qty": 0.2814519192828542,
           "since": "2026-11-10T15:45",
-          "currentPrice": 68.93,
-          "unrealizedPct": 15.8,
-          "unrealizedPnl": 3.62
+          "currentPrice": 68.85,
+          "unrealizedPct": 15.89,
+          "unrealizedPnl": 3.64
         },
         {
           "symbol": "AAVEUSDT",
@@ -87,9 +87,9 @@
           "tp": 68.91000000000001,
           "qty": 0.16673241570809366,
           "since": "2026-11-12T12:00",
-          "currentPrice": 93.37,
-          "unrealizedPct": 18.16,
-          "unrealizedPnl": 3.32
+          "currentPrice": 93.13,
+          "unrealizedPct": 18.38,
+          "unrealizedPnl": 3.35
         },
         {
           "symbol": "ATOMUSDT",
@@ -99,9 +99,9 @@
           "tp": 0.754,
           "qty": 18.601704118024305,
           "since": "2026-11-20T16:00",
-          "currentPrice": 1.118,
-          "unrealizedPct": 7.68,
-          "unrealizedPnl": 1.67
+          "currentPrice": 1.114,
+          "unrealizedPct": 8.01,
+          "unrealizedPnl": 1.75
         },
         {
           "symbol": "TRXUSDT",
@@ -111,9 +111,9 @@
           "tp": 0.26759000000000005,
           "qty": 277.22690660249435,
           "since": "2026-11-29T12:00",
-          "currentPrice": 0.28289,
-          "unrealizedPct": 4.85,
-          "unrealizedPnl": 3.89
+          "currentPrice": 0.2826,
+          "unrealizedPct": 4.94,
+          "unrealizedPnl": 3.97
         },
         {
           "symbol": "XLMUSDT",
@@ -123,21 +123,21 @@
           "tp": 0.07237000000000002,
           "qty": 190.97363505235774,
           "since": "2026-12-03T08:00",
-          "currentPrice": 0.11717,
-          "unrealizedPct": -0.87,
-          "unrealizedPnl": -0.19
+          "currentPrice": 0.11693,
+          "unrealizedPct": -0.66,
+          "unrealizedPnl": -0.15
         },
         {
           "symbol": "CRVUSDT",
           "side": "short",
           "entry": 0.1637,
-          "sl": 0.1835,
+          "sl": 0.183,
           "tp": 0.09370000000000006,
           "qty": 119.87333068934895,
           "since": "2026-12-03T08:15",
-          "currentPrice": 0.162,
-          "unrealizedPct": 1.04,
-          "unrealizedPnl": 0.2
+          "currentPrice": 0.1623,
+          "unrealizedPct": 0.86,
+          "unrealizedPnl": 0.17
         }
       ]
     }
