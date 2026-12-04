@@ -1,6 +1,6 @@
 {
   "reportDate": "2026-12-04",
-  "generatedAt": "2026-12-04T22:45:41.451Z",
+  "generatedAt": "2026-12-04T23:00:52.445Z",
   "balance": {
     "totalEq": 81.921,
     "availBal": 81.921,
@@ -38,18 +38,18 @@
       "label": "DN: Donchian 20/10 [4H] LIVE(dnbot01) 起:2026-08-24（30/15→20/10 @2026-09-24）",
       "mode": "LIVE",
       "overall": {
-        "trades": 8,
-        "wins": 3,
+        "trades": 10,
+        "wins": 5,
         "losses": 5,
-        "winRate": "37.5%",
-        "totalPnl": "-2.0000"
+        "winRate": "50.0%",
+        "totalPnl": "12.4600"
       },
       "today": {
-        "trades": 0,
-        "wins": 0,
+        "trades": 2,
+        "wins": 2,
         "losses": 0,
-        "winRate": "N/A",
-        "totalPnl": "0.0000"
+        "winRate": "100.0%",
+        "totalPnl": "14.4600"
       },
       "paperRecord": {
         "trades": 12,
@@ -59,26 +59,14 @@
         "totalPnl": "16.8400"
       },
       "balance": {
-        "totalEq": 225.4341,
-        "availBal": 137.0546,
-        "frozenBal": 88.3796
+        "totalEq": 230.3143,
+        "availBal": 172.3409,
+        "frozenBal": 57.9734
       },
-      "totalUnrealizedPnl": 27,
-      "returnPct": 12.72,
+      "totalUnrealizedPnl": 17.22,
+      "returnPct": 15.16,
       "baseUsd": 200,
       "openPositions": [
-        {
-          "symbol": "SOLUSDT",
-          "side": "short",
-          "entry": 81.86,
-          "sl": 74.25,
-          "tp": 57.80999999999999,
-          "qty": 0.2814519192828542,
-          "since": "2026-11-10T15:45",
-          "currentPrice": 59.48,
-          "unrealizedPct": 27.34,
-          "unrealizedPnl": 6.27
-        },
         {
           "symbol": "AAVEUSDT",
           "side": "short",
@@ -87,9 +75,9 @@
           "tp": 68.91000000000001,
           "qty": 0.16673241570809366,
           "since": "2026-11-12T12:00",
-          "currentPrice": 82.18,
-          "unrealizedPct": 27.97,
-          "unrealizedPnl": 5.11
+          "currentPrice": 77.48,
+          "unrealizedPct": 32.09,
+          "unrealizedPnl": 5.86
         },
         {
           "symbol": "ATOMUSDT",
@@ -99,21 +87,9 @@
           "tp": 0.754,
           "qty": 18.601704118024305,
           "since": "2026-11-20T16:00",
-          "currentPrice": 1.013,
-          "unrealizedPct": 16.35,
-          "unrealizedPnl": 3.56
-        },
-        {
-          "symbol": "TRXUSDT",
-          "side": "short",
-          "entry": 0.2973,
-          "sl": 0.30932,
-          "tp": 0.26759000000000005,
-          "qty": 277.22690660249435,
-          "since": "2026-11-29T12:00",
-          "currentPrice": 0.26882,
-          "unrealizedPct": 9.58,
-          "unrealizedPnl": 7.69
+          "currentPrice": 0.947,
+          "unrealizedPct": 21.8,
+          "unrealizedPnl": 4.75
         },
         {
           "symbol": "XLMUSDT",
@@ -123,9 +99,9 @@
           "tp": 0.07237000000000002,
           "qty": 190.97363505235774,
           "since": "2026-12-03T08:00",
-          "currentPrice": 0.10765,
-          "unrealizedPct": 7.33,
-          "unrealizedPnl": 1.62
+          "currentPrice": 0.10237,
+          "unrealizedPct": 11.87,
+          "unrealizedPnl": 2.62
         },
         {
           "symbol": "CRVUSDT",
@@ -135,9 +111,33 @@
           "tp": 0.09370000000000006,
           "qty": 119.87333068934895,
           "since": "2026-12-03T08:15",
-          "currentPrice": 0.1406,
-          "unrealizedPct": 14.11,
-          "unrealizedPnl": 2.75
+          "currentPrice": 0.1302,
+          "unrealizedPct": 20.46,
+          "unrealizedPnl": 3.99
+        },
+        {
+          "symbol": "BNBUSDT",
+          "side": "short",
+          "entry": 431.02,
+          "sl": 574.54,
+          "tp": 300.6100000000001,
+          "qty": 0.05036301086562245,
+          "since": "2026-12-04T23:00",
+          "currentPrice": 431.1,
+          "unrealizedPct": -0.02,
+          "unrealizedPnl": 0
+        },
+        {
+          "symbol": "DOTUSDT",
+          "side": "short",
+          "entry": 0.5067,
+          "sl": 0.6947,
+          "tp": 0.3368000000000001,
+          "qty": 38.546911333947904,
+          "since": "2026-12-04T23:00",
+          "currentPrice": 0.5066,
+          "unrealizedPct": 0.02,
+          "unrealizedPnl": 0
         }
       ]
     }
