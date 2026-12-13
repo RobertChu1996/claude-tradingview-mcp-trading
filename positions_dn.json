@@ -31,22 +31,6 @@
       "signalEntry": 1.214
     },
     {
-      "symbol": "XLMUSDT",
-      "side": "short",
-      "entryPrice": 0.11616,
-      "initialSL": 0.13846,
-      "currentSL": 0.12648,
-      "tp": 0.07237000000000002,
-      "quantity": 190.97363505235774,
-      "entryTime": 1796284846237,
-      "tpRatioApplied": 2,
-      "marginPct": 0.027656102379111917,
-      "orderId": "4153449882983018497",
-      "algoId": "4153449895666593793",
-      "sizeUSD": 22.0704,
-      "signalEntry": 0.11643
-    },
-    {
       "symbol": "CRVUSDT",
       "side": "short",
       "entryPrice": 0.1637,
@@ -252,6 +236,25 @@
       "exitTime": 1796424430201,
       "exitPrice": 0.26768,
       "pnl": 7.746562045528329
+    },
+    {
+      "symbol": "XLMUSDT",
+      "side": "short",
+      "entryPrice": 0.11616,
+      "initialSL": 0.13846,
+      "currentSL": 0.12648,
+      "tp": 0.07237000000000002,
+      "quantity": 190.97363505235774,
+      "entryTime": 1796284846237,
+      "tpRatioApplied": 2,
+      "marginPct": 0.027656102379111917,
+      "orderId": "4153449882983018497",
+      "algoId": "4153449895666593793",
+      "sizeUSD": 22.0704,
+      "signalEntry": 0.11643,
+      "exitTime": 1797149134093,
+      "exitPrice": 0.12656,
+      "pnl": -2.087694823004282
     }
   ],
   "cooldown": {
@@ -260,7 +263,7 @@
     "ETCUSDT": 1787184049826,
     "RENDERUSDT": 1787184049826,
     "NEARUSDT": 1792407842987,
-    "XLMUSDT": 1787184049826,
+    "XLMUSDT": 1797149729163,
     "XRPUSDT": 1787184049826,
     "SEIUSDT": 1787227249543,
     "JUPUSDT": 1787227249543,
