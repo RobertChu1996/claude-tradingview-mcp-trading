@@ -31,22 +31,6 @@
       "signalEntry": 1.214
     },
     {
-      "symbol": "CRVUSDT",
-      "side": "short",
-      "entryPrice": 0.1637,
-      "initialSL": 0.1987,
-      "currentSL": 0.1352,
-      "tp": 0.09370000000000006,
-      "quantity": 119.87333068934895,
-      "entryTime": 1796285729542,
-      "tpRatioApplied": 2,
-      "marginPct": 0.0018326206475259297,
-      "orderId": "4153479515103244289",
-      "algoId": "4153479527317057537",
-      "sizeUSD": 19.4803,
-      "signalEntry": 0.1637
-    },
-    {
       "symbol": "BNBUSDT",
       "side": "short",
       "entryPrice": 431.02,
@@ -274,6 +258,25 @@
       "exitTime": 1797519205648,
       "exitPrice": 0.5756,
       "pnl": -2.724887610918258
+    },
+    {
+      "symbol": "CRVUSDT",
+      "side": "short",
+      "entryPrice": 0.1637,
+      "initialSL": 0.1987,
+      "currentSL": 0.1352,
+      "tp": 0.09370000000000006,
+      "quantity": 119.87333068934895,
+      "entryTime": 1796285729542,
+      "tpRatioApplied": 2,
+      "marginPct": 0.0018326206475259297,
+      "orderId": "4153479515103244289",
+      "algoId": "4153479527317057537",
+      "sizeUSD": 19.4803,
+      "signalEntry": 0.1637,
+      "exitTime": 1797527144020,
+      "exitPrice": 0.1352,
+      "pnl": 3.3889842496001945
     }
   ],
   "cooldown": {
@@ -294,7 +297,7 @@
     "BNBUSDT": 1795190449640,
     "DYDXUSDT": 1792407842987,
     "AAVEUSDT": 1792407842987,
-    "CRVUSDT": 1793238331440,
+    "CRVUSDT": 1797527733551,
     "TRXUSDT": 1796425247237,
     "POLUSDT": 1794325535470,
     "LINKUSDT": 1795747528233,
