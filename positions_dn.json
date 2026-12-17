@@ -63,22 +63,6 @@
       "signalEntry": 483.23
     },
     {
-      "symbol": "DOTUSDT",
-      "side": "short",
-      "entryPrice": 0.5067,
-      "initialSL": 0.6947,
-      "currentSL": 0.5756,
-      "tp": 0.3368000000000001,
-      "quantity": 38.546911333947904,
-      "entryTime": 1796425247237,
-      "tpRatioApplied": 2,
-      "marginPct": 0.012339242266249557,
-      "orderId": "4158160890070773761",
-      "algoId": "4158160898929143809",
-      "sizeUSD": 19.2546,
-      "signalEntry": 0.5754
-    },
-    {
       "symbol": "ONDOUSDT",
       "side": "short",
       "entryPrice": 0.2032,
@@ -271,10 +255,29 @@
       "exitTime": 1797149134093,
       "exitPrice": 0.12656,
       "pnl": -2.087694823004282
+    },
+    {
+      "symbol": "DOTUSDT",
+      "side": "short",
+      "entryPrice": 0.5067,
+      "initialSL": 0.6947,
+      "currentSL": 0.5756,
+      "tp": 0.3368000000000001,
+      "quantity": 38.546911333947904,
+      "entryTime": 1796425247237,
+      "tpRatioApplied": 2,
+      "marginPct": 0.012339242266249557,
+      "orderId": "4158160890070773761",
+      "algoId": "4158160898929143809",
+      "sizeUSD": 19.2546,
+      "signalEntry": 0.5754,
+      "exitTime": 1797519205648,
+      "exitPrice": 0.5756,
+      "pnl": -2.724887610918258
     }
   ],
   "cooldown": {
-    "DOTUSDT": 1785888064659,
+    "DOTUSDT": 1797519650705,
     "ATOMUSDT": 1786377654911,
     "ETCUSDT": 1787184049826,
     "RENDERUSDT": 1787184049826,
