@@ -1,21 +1,6 @@
 {
   "open": [
     {
-      "symbol": "AAVEUSDT",
-      "side": "short",
-      "entryPrice": 114.095,
-      "initialSL": 136.95,
-      "currentSL": 95.64,
-      "tp": 68.91000000000001,
-      "quantity": 0.16673241570809366,
-      "entryTime": 1794484849485,
-      "orderId": "4093051959707635712",
-      "algoId": "4093051967773663232",
-      "sizeUSD": 18.255200000000002,
-      "signalEntry": 114.27,
-      "tpRatioApplied": 2
-    },
-    {
       "symbol": "ATOMUSDT",
       "side": "short",
       "entryPrice": 1.211,
@@ -277,6 +262,24 @@
       "exitTime": 1797527144020,
       "exitPrice": 0.1352,
       "pnl": 3.3889842496001945
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "side": "short",
+      "entryPrice": 114.095,
+      "initialSL": 136.95,
+      "currentSL": 95.64,
+      "tp": 68.91000000000001,
+      "quantity": 0.16673241570809366,
+      "entryTime": 1794484849485,
+      "orderId": "4093051959707635712",
+      "algoId": "4093051967773663232",
+      "sizeUSD": 18.255200000000002,
+      "signalEntry": 114.27,
+      "tpRatioApplied": 2,
+      "exitTime": 1797612283911,
+      "exitPrice": 95.65,
+      "pnl": 2.9263998707815193
     }
   ],
   "cooldown": {
@@ -296,7 +299,7 @@
     "GMXUSDT": 1794175242530,
     "BNBUSDT": 1795190449640,
     "DYDXUSDT": 1792407842987,
-    "AAVEUSDT": 1792407842987,
+    "AAVEUSDT": 1797612355538,
     "CRVUSDT": 1797527733551,
     "TRXUSDT": 1796425247237,
     "POLUSDT": 1794325535470,
