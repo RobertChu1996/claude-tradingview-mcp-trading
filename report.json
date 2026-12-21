@@ -1,6 +1,6 @@
 {
   "reportDate": "2026-12-21",
-  "generatedAt": "2026-12-21T08:00:52.203Z",
+  "generatedAt": "2026-12-21T08:02:48.205Z",
   "balance": {
     "totalEq": 81.921,
     "availBal": 81.921,
@@ -18,11 +18,11 @@
     "dmc": {
       "label": "B: DMC/SMA25 [4H] 起:2026-05-29",
       "overall": {
-        "trades": 0,
-        "wins": 0,
-        "losses": 0,
-        "winRate": "N/A",
-        "totalPnl": "0.0000"
+        "trades": 74,
+        "wins": 15,
+        "losses": 59,
+        "winRate": "20.3%",
+        "totalPnl": "-31.4972"
       },
       "today": {
         "trades": 0,
@@ -38,11 +38,11 @@
       "label": "DN: Donchian 20/10 [4H] LIVE(dnbot01) 起:2026-08-24（30/15→20/10 @2026-09-24）",
       "mode": "LIVE",
       "overall": {
-        "trades": 0,
-        "wins": 0,
-        "losses": 0,
-        "winRate": "N/A",
-        "totalPnl": "0.0000"
+        "trades": 14,
+        "wins": 7,
+        "losses": 7,
+        "winRate": "50.0%",
+        "totalPnl": "13.9700"
       },
       "today": {
         "trades": 0,
@@ -52,29 +52,44 @@
         "totalPnl": "0.0000"
       },
       "paperRecord": {
-        "trades": 0,
-        "wins": 0,
-        "losses": 0,
-        "winRate": "N/A",
-        "totalPnl": "0.0000"
+        "trades": 12,
+        "wins": 6,
+        "losses": 6,
+        "winRate": "50.0%",
+        "totalPnl": "16.8400"
       },
       "balance": {
-        "totalEq": 221.4576,
+        "totalEq": 221.4641,
         "availBal": 202.8647,
-        "frozenBal": 18.5929
+        "frozenBal": 18.5994
       },
       "totalUnrealizedPnl": 4.29,
       "returnPct": 10.73,
       "baseUsd": 200,
       "openPositions": [
         {
-          "symbol": "ONDOUSDT",
+          "symbol": "ATOMUSDT",
           "side": "short",
-          "entry": 0.1872,
-          "sl": 0.226,
-          "tp": 0.1126,
-          "qty": 116.53914044213629,
-          "since": "2026-12-21T00:00"
+          "entry": 1.211,
+          "sl": 1.039,
+          "tp": 0.754,
+          "qty": 18.601704118024305,
+          "since": "2026-11-20T16:00",
+          "currentPrice": 0.928,
+          "unrealizedPct": 23.37,
+          "unrealizedPnl": 5.09
+        },
+        {
+          "symbol": "BNBUSDT",
+          "side": "short",
+          "entry": 431.02,
+          "sl": 466.97,
+          "tp": 300.6100000000001,
+          "qty": 0.05036301086562245,
+          "since": "2026-12-04T23:00",
+          "currentPrice": 447.07,
+          "unrealizedPct": -3.72,
+          "unrealizedPnl": -0.8
         }
       ]
     }
@@ -82,11 +97,11 @@
   "strategy": {
     "label": "B: DMC/SMA25 [4H] 起:2026-05-29",
     "overall": {
-      "trades": 0,
-      "wins": 0,
-      "losses": 0,
-      "winRate": "N/A",
-      "totalPnl": "0.0000"
+      "trades": 74,
+      "wins": 15,
+      "losses": 59,
+      "winRate": "20.3%",
+      "totalPnl": "-31.4972"
     },
     "today": {
       "trades": 0,
