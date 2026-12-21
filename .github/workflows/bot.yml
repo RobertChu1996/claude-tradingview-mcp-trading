@@ -83,7 +83,6 @@ jobs:
         continue-on-error: true
 
       - name: Run DN bot (Donchian, LIVE on dnbot01 sub-account)
-        if: false   # ⏸️ 暫停 @2026-12-21（事故復原中）：wipe 後 bot 遺失 ATOM/BNB 持倉、ONDO 疑似疊單，暫停進場/trail 以免再疊單；還原 state 後改回 true 即恢復。OKX 上既有 OCO 停損仍有效。
         env:
           DATA_DIR: "."
           # LIVE：跑在獨立的 OKX 子帳戶 dnbot01（與 DMC 主帳戶完全隔離，$200 上限）
