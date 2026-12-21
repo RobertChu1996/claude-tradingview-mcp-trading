@@ -23,18 +23,39 @@ jobs:
 
       - name: Restore state from state branch
         run: |
-          git fetch origin state --depth=1 2>/dev/null || echo "No state branch yet, starting fresh"
-          git show origin/state:positions_dmc.json > positions_dmc.json 2>/dev/null || echo '{"open":[],"closed":[],"cooldown":{}}' > positions_dmc.json
-          git show origin/state:trades_dmc.csv     > trades_dmc.csv     2>/dev/null || true
-          git show origin/state:safety-check-log-dmc.json > safety-check-log-dmc.json 2>/dev/null || true
-          git show origin/state:report.json        > report.json        2>/dev/null || true
-          git show origin/state:watchlist_dmc.json > watchlist_dmc.json 2>/dev/null || true
-          # DN（模擬盤）：repo 裡有 Railway 時代的舊 state 檔，必須明確覆蓋
-          git show origin/state:positions_dn.json  > positions_dn.json  2>/dev/null || echo '{"open":[],"closed":[],"cooldown":{}}' > positions_dn.json
-          git show origin/state:trades_dn.csv      > trades_dn.csv      2>/dev/null || echo 'Date,Time(UTC),Symbol,Side,Entry,Exit,PnL,Reason,Mode,OrderID' > trades_dn.csv
-          git show origin/state:safety-check-log-dn.json > safety-check-log-dn.json 2>/dev/null || true
-          git show origin/state:watchlist_dn.json  > watchlist_dn.json  2>/dev/null || true
-          echo "State restored"
+          # ⚠️ 2026-12-18 事故修補：區分「state 分支不存在」與「fetch 暫時失敗」。
+          # 舊版 `git fetch || echo` 在偶發 fetch 失敗時會繼續往下，使每個
+          # `git show origin/state:檔案 > 檔案` 把檔案 truncate 成空，bot 再拿
+          # 空白 state 跑完並 commit，一次網路抖動就清空整個真帳本。
+          # 新版：分支存在卻 fetch 連續失敗 → 直接中止本輪，絕不用空白覆蓋。
+          if git ls-remote --exit-code --heads origin state >/dev/null 2>&1; then
+            ok=0
+            for attempt in 1 2 3 4 5; do
+              if git fetch origin state --depth=1 2>/dev/null; then ok=1; break; fi
+              echo "⚠️ fetch state 第 $attempt 次失敗，退避重試..."
+              sleep $((attempt * 3))
+            done
+            if [ "$ok" != "1" ]; then
+              echo "❌ state 分支存在但 fetch 連續失敗 → 中止本輪，避免用空白 state 覆蓋真帳本"
+              exit 1
+            fi
+            git show origin/state:positions_dmc.json > positions_dmc.json 2>/dev/null || echo '{"open":[],"closed":[],"cooldown":{}}' > positions_dmc.json
+            git show origin/state:trades_dmc.csv     > trades_dmc.csv     2>/dev/null || true
+            git show origin/state:safety-check-log-dmc.json > safety-check-log-dmc.json 2>/dev/null || true
+            git show origin/state:report.json        > report.json        2>/dev/null || true
+            git show origin/state:watchlist_dmc.json > watchlist_dmc.json 2>/dev/null || true
+            # DN（模擬盤）：repo 裡有 Railway 時代的舊 state 檔，必須明確覆蓋
+            git show origin/state:positions_dn.json  > positions_dn.json  2>/dev/null || echo '{"open":[],"closed":[],"cooldown":{}}' > positions_dn.json
+            git show origin/state:trades_dn.csv      > trades_dn.csv      2>/dev/null || echo 'Date,Time(UTC),Symbol,Side,Entry,Exit,PnL,Reason,Mode,OrderID,MarginPct' > trades_dn.csv
+            git show origin/state:safety-check-log-dn.json > safety-check-log-dn.json 2>/dev/null || true
+            git show origin/state:watchlist_dn.json  > watchlist_dn.json  2>/dev/null || true
+            echo "State restored from existing state branch"
+          else
+            echo "state 分支確實不存在（ls-remote 無此 head）→ 全新起始"
+            echo '{"open":[],"closed":[],"cooldown":{}}' > positions_dmc.json
+            echo '{"open":[],"closed":[],"cooldown":{}}' > positions_dn.json
+            echo 'Date,Time(UTC),Symbol,Side,Entry,Exit,PnL,Reason,Mode,OrderID,MarginPct' > trades_dn.csv
+          fi
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -98,6 +119,19 @@ jobs:
 
           # 用 git 底層指令建立 state branch 的 commit，不切換工作目錄的 branch
           git fetch origin state:refs/heads/state 2>/dev/null || true
+
+          # ⚠️ 2026-12-18 事故第二道防線：若本輪帳本比 state 分支上的大幅縮水
+          # （疑似被清空），拒絕推送，保護真帳本。CSV 僅會成長，正常運作永不觸發。
+          for f in trades_dn.csv trades_dmc.csv; do
+            if [ -f "$f" ]; then
+              new_lines=$(grep -c ',' "$f" 2>/dev/null || echo 0)
+              old_lines=$(git show refs/heads/state:"$f" 2>/dev/null | grep -c ',' || echo 0)
+              if [ "$old_lines" -gt 5 ] && [ "$new_lines" -lt $((old_lines / 2)) ]; then
+                echo "❌ $f 從 $old_lines 列縮到 $new_lines 列（疑似被清空）→ 中止推送，保護真帳本"
+                exit 1
+              fi
+            fi
+          done
 
           git read-tree --empty
           for f in positions_dmc.json trades_dmc.csv safety-check-log-dmc.json report.json watchlist_dmc.json \
