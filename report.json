@@ -1,6 +1,6 @@
 {
   "reportDate": "2026-12-22",
-  "generatedAt": "2026-12-22T07:45:44.442Z",
+  "generatedAt": "2026-12-22T08:01:00.453Z",
   "balance": {
     "totalEq": 81.921,
     "availBal": 81.921,
@@ -59,12 +59,12 @@
         "totalPnl": "16.8400"
       },
       "balance": {
-        "totalEq": 222.5994,
-        "availBal": 202.8647,
-        "frozenBal": 19.7347
+        "totalEq": 222.5024,
+        "availBal": 186.6476,
+        "frozenBal": 35.8548
       },
-      "totalUnrealizedPnl": 5.44,
-      "returnPct": 11.3,
+      "totalUnrealizedPnl": 5.38,
+      "returnPct": 11.25,
       "baseUsd": 200,
       "openPositions": [
         {
@@ -75,9 +75,9 @@
           "tp": 0.754,
           "qty": 18.601704118024305,
           "since": "2026-11-20T16:00",
-          "currentPrice": 0.889,
-          "unrealizedPct": 26.59,
-          "unrealizedPnl": 5.8
+          "currentPrice": 0.89,
+          "unrealizedPct": 26.51,
+          "unrealizedPnl": 5.78
         },
         {
           "symbol": "BNBUSDT",
@@ -87,9 +87,33 @@
           "tp": 300.6100000000001,
           "qty": 0.05036301086562245,
           "since": "2026-12-04T23:00",
-          "currentPrice": 438.15,
-          "unrealizedPct": -1.65,
-          "unrealizedPnl": -0.36
+          "currentPrice": 439.17,
+          "unrealizedPct": -1.89,
+          "unrealizedPnl": -0.41
+        },
+        {
+          "symbol": "NEARUSDT",
+          "side": "short",
+          "entry": 2.091,
+          "sl": 2.572,
+          "tp": 1.1469999999999998,
+          "qty": 9.358445234079507,
+          "since": "2026-12-22T08:00",
+          "currentPrice": 2.089,
+          "unrealizedPct": 0.1,
+          "unrealizedPnl": 0.02
+        },
+        {
+          "symbol": "POLUSDT",
+          "side": "short",
+          "entry": 0.05511,
+          "sl": 0.06331,
+          "tp": 0.03897999999999999,
+          "qty": 548.121021724755,
+          "since": "2026-12-22T08:00",
+          "currentPrice": 0.05512,
+          "unrealizedPct": -0.02,
+          "unrealizedPnl": -0.01
         }
       ]
     }
