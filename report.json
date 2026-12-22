@@ -1,6 +1,6 @@
 {
   "reportDate": "2026-12-22",
-  "generatedAt": "2026-12-22T21:15:44.537Z",
+  "generatedAt": "2026-12-22T21:30:53.115Z",
   "balance": {
     "totalEq": 81.921,
     "availBal": 81.921,
@@ -38,18 +38,18 @@
       "label": "DN: Donchian 20/10 [4H] LIVE(dnbot01) 起:2026-08-24（30/15→20/10 @2026-09-24）",
       "mode": "LIVE",
       "overall": {
-        "trades": 14,
+        "trades": 15,
         "wins": 7,
-        "losses": 7,
-        "winRate": "50.0%",
-        "totalPnl": "13.9700"
+        "losses": 8,
+        "winRate": "46.7%",
+        "totalPnl": "12.5400"
       },
       "today": {
-        "trades": 0,
+        "trades": 1,
         "wins": 0,
-        "losses": 0,
-        "winRate": "N/A",
-        "totalPnl": "0.0000"
+        "losses": 1,
+        "winRate": "0.0%",
+        "totalPnl": "-1.4300"
       },
       "paperRecord": {
         "trades": 12,
@@ -59,12 +59,12 @@
         "totalPnl": "16.8400"
       },
       "balance": {
-        "totalEq": 219.0291,
-        "availBal": 186.6476,
-        "frozenBal": 32.3815
+        "totalEq": 218.0948,
+        "availBal": 192.4074,
+        "frozenBal": 25.6874
       },
-      "totalUnrealizedPnl": 1.92,
-      "returnPct": 9.51,
+      "totalUnrealizedPnl": 2.47,
+      "returnPct": 9.05,
       "baseUsd": 200,
       "openPositions": [
         {
@@ -75,21 +75,9 @@
           "tp": 0.754,
           "qty": 18.601704118024305,
           "since": "2026-11-20T16:00",
-          "currentPrice": 0.942,
-          "unrealizedPct": 22.21,
-          "unrealizedPnl": 4.84
-        },
-        {
-          "symbol": "BNBUSDT",
-          "side": "short",
-          "entry": 431.02,
-          "sl": 460.06,
-          "tp": 300.6100000000001,
-          "qty": 0.05036301086562245,
-          "since": "2026-12-04T23:00",
-          "currentPrice": 457.25,
-          "unrealizedPct": -6.09,
-          "unrealizedPnl": -1.31
+          "currentPrice": 0.949,
+          "unrealizedPct": 21.64,
+          "unrealizedPnl": 4.72
         },
         {
           "symbol": "NEARUSDT",
@@ -99,9 +87,9 @@
           "tp": 1.1469999999999998,
           "qty": 9.358445234079507,
           "since": "2026-12-22T08:00",
-          "currentPrice": 2.213,
-          "unrealizedPct": -5.83,
-          "unrealizedPnl": -1.1
+          "currentPrice": 2.23,
+          "unrealizedPct": -6.65,
+          "unrealizedPnl": -1.25
         },
         {
           "symbol": "POLUSDT",
@@ -111,9 +99,9 @@
           "tp": 0.03897999999999999,
           "qty": 548.121021724755,
           "since": "2026-12-22T08:00",
-          "currentPrice": 0.05605,
-          "unrealizedPct": -1.71,
-          "unrealizedPnl": -0.51
+          "currentPrice": 0.05697,
+          "unrealizedPct": -3.38,
+          "unrealizedPnl": -1
         }
       ]
     }
