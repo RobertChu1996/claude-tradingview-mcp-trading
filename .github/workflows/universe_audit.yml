@@ -1,0 +1,54 @@
+name: DN Universe structural audit (monthly)
+
+on:
+  schedule:
+    - cron: '0 2 1 * *'     # 每月 1 號 02:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Run structural audit (OKX swap + CoinGecko mcap, read-only)
+        run: node audit_universe.js
+
+      - name: Commit universe_audit.json to state branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          [ -f universe_audit.json ] || { echo "no audit output"; exit 1; }
+          BLOB=$(git hash-object -w universe_audit.json)
+          pushed=false
+          for attempt in 1 2 3 4 5; do
+            git fetch origin state:refs/heads/state 2>/dev/null || true
+            PARENT=$(git rev-parse --verify refs/heads/state 2>/dev/null || echo "")
+            if [ -n "$PARENT" ]; then
+              git read-tree "$PARENT"
+              git update-index --add --cacheinfo 100644,$BLOB,universe_audit.json
+              TREE=$(git write-tree)
+              COMMIT=$(git commit-tree "$TREE" -p "$PARENT" -m "universe-audit: $(date -u +'%Y-%m-%dT%H:%M:%SZ')")
+            else
+              # state 不存在才會走到這（理論上不會）：只放這一個檔
+              git read-tree --empty
+              git update-index --add --cacheinfo 100644,$BLOB,universe_audit.json
+              TREE=$(git write-tree)
+              COMMIT=$(git commit-tree "$TREE" -m "universe-audit: $(date -u +'%Y-%m-%dT%H:%M:%SZ')")
+            fi
+            git update-ref refs/heads/state "$COMMIT"
+            if git push origin refs/heads/state:refs/heads/state; then echo "audit committed (attempt $attempt)"; pushed=true; break; fi
+            echo "push 第 $attempt 次失敗，重試..."; sleep $((attempt*3))
+          done
+          [ "$pushed" = true ] || { echo "❌ 推送失敗"; exit 1; }
