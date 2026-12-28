@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-12-28T15:17:20.998Z",
+  "criteria": {
+    "MCAP_TOP": 80,
+    "MIN_HISTORY_BARS": 1080,
+    "SWAP_TURNOVER_FLOOR": 1000000,
+    "note": "加入=CoinGecko市值前80(排除穩定/包裝/交易所幣)+OKX有swap+4H歷史≥1080根；移除=OKX swap下架或周轉過低。非回測績效。"
+  },
+  "universeSize": 49,
+  "removeCandidates": [
+    {
+      "sym": "DYDXUSDT",
+      "severity": "軟",
+      "reason": "swap 24h 周轉 $0.6M < $1M",
+      "mcapRank": ">100"
+    },
+    {
+      "sym": "GMXUSDT",
+      "severity": "軟",
+      "reason": "swap 24h 周轉 $0.5M < $1M",
+      "mcapRank": ">100"
+    }
+  ],
+  "addCandidates": [
+    {
+      "sym": "HYPEUSDT",
+      "mcapRank": 10,
+      "swapTurnoverM": 134,
+      "historyBars": 1200,
+      "qualifies": true,
+      "mcapUsdB": 16.2
+    },
+    {
+      "sym": "SHIBUSDT",
+      "mcapRank": 43,
+      "swapTurnoverM": 8,
+      "historyBars": 1200,
+      "qualifies": true,
+      "mcapUsdB": 1.8
+    },
+    {
+      "sym": "PEPEUSDT",
+      "mcapRank": 49,
+      "swapTurnoverM": 76,
+      "historyBars": 1200,
+      "qualifies": true,
+      "mcapUsdB": 1.6
+    },
+    {
+      "sym": "PIEVERSEUSDT",
+      "mcapRank": 56,
+      "swapTurnoverM": 46,
+      "historyBars": 1200,
+      "qualifies": true,
+      "mcapUsdB": 1.3
+    },
+    {
+      "sym": "PUMPUSDT",
+      "mcapRank": 60,
+      "swapTurnoverM": 120,
+      "historyBars": 1200,
+      "qualifies": true,
+      "mcapUsdB": 1.1
+    },
+    {
+      "sym": "LITUSDT",
+      "mcapRank": 79,
+      "swapTurnoverM": 18,
+      "historyBars": 1200,
+      "qualifies": true,
+      "mcapUsdB": 0.6
+    }
+  ],
+  "addShortHistory": [
+    {
+      "sym": "VVVUSDT",
+      "mcapRank": 44,
+      "historyBars": 1071
+    }
+  ]
+}
