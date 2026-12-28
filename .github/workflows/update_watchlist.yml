@@ -1,8 +1,11 @@
 name: Update DMC Watchlist (weekly)
 
 on:
-  schedule:
-    - cron: '0 1 * * 1'   # 每週一 01:00 UTC
+  # 2026-12-28 停用每週自動排程：DMC 已退役(bot.yml 的 Run DMC step if:false)，
+  # 這支只是在空轉更新一份沒有 bot 在交易的 watchlist_dmc.json。保留 workflow_dispatch
+  # 以便需要時手動跑；要恢復自動只需把下面 schedule 區塊取消註解。
+  # schedule:
+  #   - cron: '0 1 * * 1'   # 每週一 01:00 UTC
   workflow_dispatch:        # 允許手動觸發
 
 permissions:
