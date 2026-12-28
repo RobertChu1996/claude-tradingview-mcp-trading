@@ -1,6 +1,6 @@
 {
   "reportDate": "2026-12-28",
-  "generatedAt": "2026-12-28T11:45:43.603Z",
+  "generatedAt": "2026-12-28T12:01:09.155Z",
   "balance": {
     "totalEq": 81.921,
     "availBal": 81.921,
@@ -59,12 +59,12 @@
         "totalPnl": "16.8400"
       },
       "balance": {
-        "totalEq": 220.7455,
-        "availBal": 192.4074,
-        "frozenBal": 28.3381
+        "totalEq": 220.7869,
+        "availBal": 179.584,
+        "frozenBal": 41.2029
       },
-      "totalUnrealizedPnl": 5.16,
-      "returnPct": 10.37,
+      "totalUnrealizedPnl": 5.22,
+      "returnPct": 10.39,
       "baseUsd": 200,
       "openPositions": [
         {
@@ -75,9 +75,9 @@
           "tp": 0.754,
           "qty": 18.601704118024305,
           "since": "2026-11-20T16:00",
-          "currentPrice": 0.9049,
-          "unrealizedPct": 25.28,
-          "unrealizedPnl": 5.51
+          "currentPrice": 0.9028,
+          "unrealizedPct": 25.45,
+          "unrealizedPnl": 5.55
         },
         {
           "symbol": "NEARUSDT",
@@ -87,9 +87,9 @@
           "tp": 1.1469999999999998,
           "qty": 9.358445234079507,
           "since": "2026-12-22T08:00",
-          "currentPrice": 2.115,
-          "unrealizedPct": -1.15,
-          "unrealizedPnl": -0.22
+          "currentPrice": 2.113,
+          "unrealizedPct": -1.05,
+          "unrealizedPnl": -0.2
         },
         {
           "symbol": "POLUSDT",
@@ -99,9 +99,21 @@
           "tp": 0.03897999999999999,
           "qty": 548.121021724755,
           "since": "2026-12-22T08:00",
-          "currentPrice": 0.05535,
-          "unrealizedPct": -0.44,
-          "unrealizedPnl": -0.13
+          "currentPrice": 0.05536,
+          "unrealizedPct": -0.45,
+          "unrealizedPnl": -0.14
+        },
+        {
+          "symbol": "XLMUSDT",
+          "side": "short",
+          "entry": 0.10975,
+          "sl": 0.12219,
+          "tp": 0.08508000000000002,
+          "qty": 356.6650152314682,
+          "since": "2026-12-28T12:01",
+          "currentPrice": 0.10971,
+          "unrealizedPct": 0.04,
+          "unrealizedPnl": 0.01
         }
       ]
     }
