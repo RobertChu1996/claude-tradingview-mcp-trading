@@ -2,3 +2,6 @@
 *.log
 safety-check-log.json
 node_modules/
+
+# DN 結構性審計的產出(存在 state 分支,不入 main)
+universe_audit.json
