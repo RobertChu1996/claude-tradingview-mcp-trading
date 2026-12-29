@@ -65,6 +65,8 @@ const FALLBACK_SYMBOLS = [
   // 2026-10-19 更新：移除 OKX 已下架的 RUNE/VET；補結構性大市值幣（OKX 有掛牌+歷史足，非回測選）
   "POLUSDT","ONDOUSDT","TAOUSDT","PYTHUSDT","ENSUSDT","IMXUSDT",
   // 2026-12-29：每月結構性審計淘汰 DYDX/GMX（OKX 永續 24h 周轉乾掉 <$1M + 掉出市值前 100，非回測績效）
+  // 2026-12-29：審計加入候選，人工確認後納入結構性大市值幣（CoinGecko 市值前段 + OKX 現貨/永續+歷史足，非回測選）
+  "HYPEUSDT","SHIBUSDT",
 
 ];
 
