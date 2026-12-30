@@ -16,22 +16,6 @@
       "signalEntry": 1.214
     },
     {
-      "symbol": "NEARUSDT",
-      "side": "short",
-      "entryPrice": 2.091,
-      "initialSL": 2.572,
-      "currentSL": 2.429,
-      "tp": 1.1469999999999998,
-      "quantity": 9.358445234079507,
-      "entryTime": 1797926448608,
-      "tpRatioApplied": 2,
-      "marginPct": 0.0109680495946591,
-      "orderId": "4208532828420780033",
-      "algoId": "4208532839862841345",
-      "sizeUSD": 18.819000000000003,
-      "signalEntry": 2.097
-    },
-    {
       "symbol": "POLUSDT",
       "side": "short",
       "entryPrice": 0.05511,
@@ -315,6 +299,25 @@
       "exitTime": 1797974801458,
       "exitPrice": 460.15,
       "pnl": -1.434664870962039
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "short",
+      "entryPrice": 2.091,
+      "initialSL": 2.572,
+      "currentSL": 2.429,
+      "tp": 1.1469999999999998,
+      "quantity": 9.358445234079507,
+      "entryTime": 1797926448608,
+      "tpRatioApplied": 2,
+      "marginPct": 0.0109680495946591,
+      "orderId": "4208532828420780033",
+      "algoId": "4208532839862841345",
+      "sizeUSD": 18.819000000000003,
+      "signalEntry": 2.097,
+      "exitTime": 1798628417009,
+      "exitPrice": 2.431,
+      "pnl": -3.0609070559952873
     }
   ],
   "cooldown": {
@@ -322,7 +325,7 @@
     "ATOMUSDT": 1786377654911,
     "ETCUSDT": 1787184049826,
     "RENDERUSDT": 1787184049826,
-    "NEARUSDT": 1792407842987,
+    "NEARUSDT": 1798628453912,
     "XLMUSDT": 1797149729163,
     "XRPUSDT": 1787184049826,
     "SEIUSDT": 1787227249543,
