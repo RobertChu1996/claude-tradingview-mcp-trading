@@ -1,6 +1,6 @@
 {
   "reportDate": "2026-12-31",
-  "generatedAt": "2026-12-31T15:45:41.468Z",
+  "generatedAt": "2026-12-31T16:01:00.103Z",
   "balance": {
     "totalEq": 81.921,
     "availBal": 81.921,
@@ -59,12 +59,12 @@
         "totalPnl": "16.8400"
       },
       "balance": {
-        "totalEq": 215.255,
-        "availBal": 194.1025,
-        "frozenBal": 21.1525
+        "totalEq": 215.8011,
+        "availBal": 170.3537,
+        "frozenBal": 45.4474
       },
-      "totalUnrealizedPnl": 0.74,
-      "returnPct": 7.63,
+      "totalUnrealizedPnl": 1.33,
+      "returnPct": 7.9,
       "baseUsd": 200,
       "openPositions": [
         {
@@ -75,9 +75,9 @@
           "tp": 0.08508000000000002,
           "qty": 356.6650152314682,
           "since": "2026-12-28T12:01",
-          "currentPrice": 0.1072,
-          "unrealizedPct": 2.32,
-          "unrealizedPnl": 0.89
+          "currentPrice": 0.10609,
+          "unrealizedPct": 3.33,
+          "unrealizedPnl": 1.28
         },
         {
           "symbol": "FETUSDT",
@@ -87,9 +87,33 @@
           "tp": 0.044570000000000026,
           "qty": 324.48956630597405,
           "since": "2026-12-30T20:00",
-          "currentPrice": 0.07194,
-          "unrealizedPct": -0.66,
-          "unrealizedPnl": -0.15
+          "currentPrice": 0.07135,
+          "unrealizedPct": 0.17,
+          "unrealizedPnl": 0.04
+        },
+        {
+          "symbol": "HBARUSDT",
+          "side": "short",
+          "entry": 0.04346,
+          "sl": 0.04861,
+          "tp": 0.03373,
+          "qty": 868.9841649448476,
+          "since": "2026-12-31T16:00",
+          "currentPrice": 0.04344,
+          "unrealizedPct": 0.05,
+          "unrealizedPnl": 0.02
+        },
+        {
+          "symbol": "SHIBUSDT",
+          "side": "short",
+          "entry": 0.000002936,
+          "sl": 0.000003325,
+          "tp": 0.0000022059999999999997,
+          "qty": 11555392.649132555,
+          "since": "2026-12-31T16:00",
+          "currentPrice": 0.000002937,
+          "unrealizedPct": -0.03,
+          "unrealizedPnl": -0.01
         }
       ]
     }
