@@ -1,6 +1,6 @@
 {
   "reportDate": "2026-12-31",
-  "generatedAt": "2026-12-31T07:30:55.375Z",
+  "generatedAt": "2026-12-31T07:45:45.607Z",
   "balance": {
     "totalEq": 81.921,
     "availBal": 81.921,
@@ -38,18 +38,18 @@
       "label": "DN: Donchian 20/10 [4H] LIVE(dnbot01) 起:2026-08-24（30/15→20/10 @2026-09-24）",
       "mode": "LIVE",
       "overall": {
-        "trades": 17,
-        "wins": 7,
+        "trades": 18,
+        "wins": 8,
         "losses": 10,
-        "winRate": "41.2%",
-        "totalPnl": "7.4100"
+        "winRate": "44.4%",
+        "totalPnl": "11.2000"
       },
       "today": {
-        "trades": 1,
-        "wins": 0,
+        "trades": 2,
+        "wins": 1,
         "losses": 1,
-        "winRate": "0.0%",
-        "totalPnl": "-2.0700"
+        "winRate": "50.0%",
+        "totalPnl": "1.7200"
       },
       "paperRecord": {
         "trades": 12,
@@ -59,26 +59,14 @@
         "totalPnl": "16.8400"
       },
       "balance": {
-        "totalEq": 214.0738,
-        "availBal": 183.0401,
-        "frozenBal": 31.0337
+        "totalEq": 213.6916,
+        "availBal": 194.1025,
+        "frozenBal": 19.5891
       },
-      "totalUnrealizedPnl": 3.64,
-      "returnPct": 7.04,
+      "totalUnrealizedPnl": -0.82,
+      "returnPct": 6.85,
       "baseUsd": 200,
       "openPositions": [
-        {
-          "symbol": "ATOMUSDT",
-          "side": "short",
-          "entry": 1.211,
-          "sl": 0.984,
-          "tp": 0.754,
-          "qty": 18.601704118024305,
-          "since": "2026-11-20T16:00",
-          "currentPrice": 0.9722,
-          "unrealizedPct": 19.72,
-          "unrealizedPnl": 4.3
-        },
         {
           "symbol": "XLMUSDT",
           "side": "short",
@@ -87,9 +75,9 @@
           "tp": 0.08508000000000002,
           "qty": 356.6650152314682,
           "since": "2026-12-28T12:01",
-          "currentPrice": 0.10937,
-          "unrealizedPct": 0.35,
-          "unrealizedPnl": 0.13
+          "currentPrice": 0.10963,
+          "unrealizedPct": 0.11,
+          "unrealizedPnl": 0.04
         },
         {
           "symbol": "FETUSDT",
@@ -99,9 +87,9 @@
           "tp": 0.044570000000000026,
           "qty": 324.48956630597405,
           "since": "2026-12-30T20:00",
-          "currentPrice": 0.07393,
-          "unrealizedPct": -3.44,
-          "unrealizedPnl": -0.79
+          "currentPrice": 0.07416,
+          "unrealizedPct": -3.76,
+          "unrealizedPnl": -0.86
         }
       ]
     }
