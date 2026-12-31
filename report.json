@@ -1,6 +1,6 @@
 {
   "reportDate": "2026-12-31",
-  "generatedAt": "2026-12-31T00:46:03.357Z",
+  "generatedAt": "2026-12-31T01:01:01.757Z",
   "balance": {
     "totalEq": 81.921,
     "availBal": 81.921,
@@ -38,18 +38,18 @@
       "label": "DN: Donchian 20/10 [4H] LIVE(dnbot01) 起:2026-08-24（30/15→20/10 @2026-09-24）",
       "mode": "LIVE",
       "overall": {
-        "trades": 16,
+        "trades": 17,
         "wins": 7,
-        "losses": 9,
-        "winRate": "43.8%",
-        "totalPnl": "9.4800"
+        "losses": 10,
+        "winRate": "41.2%",
+        "totalPnl": "7.4100"
       },
       "today": {
-        "trades": 0,
+        "trades": 1,
         "wins": 0,
-        "losses": 0,
-        "winRate": "N/A",
-        "totalPnl": "0.0000"
+        "losses": 1,
+        "winRate": "0.0%",
+        "totalPnl": "-2.0700"
       },
       "paperRecord": {
         "trades": 12,
@@ -59,12 +59,12 @@
         "totalPnl": "16.8400"
       },
       "balance": {
-        "totalEq": 214.9021,
-        "availBal": 175.1706,
-        "frozenBal": 39.7315
+        "totalEq": 213.3807,
+        "availBal": 183.0401,
+        "frozenBal": 30.3406
       },
-      "totalUnrealizedPnl": 2.47,
-      "returnPct": 7.45,
+      "totalUnrealizedPnl": 2.95,
+      "returnPct": 6.69,
       "baseUsd": 200,
       "openPositions": [
         {
@@ -75,21 +75,9 @@
           "tp": 0.754,
           "qty": 18.601704118024305,
           "since": "2026-11-20T16:00",
-          "currentPrice": 0.9193,
-          "unrealizedPct": 24.09,
-          "unrealizedPnl": 5.25
-        },
-        {
-          "symbol": "POLUSDT",
-          "side": "short",
-          "entry": 0.05511,
-          "sl": 0.05878,
-          "tp": 0.03897999999999999,
-          "qty": 548.121021724755,
-          "since": "2026-12-22T08:00",
-          "currentPrice": 0.05804,
-          "unrealizedPct": -5.32,
-          "unrealizedPnl": -1.58
+          "currentPrice": 0.9303,
+          "unrealizedPct": 23.18,
+          "unrealizedPnl": 5.05
         },
         {
           "symbol": "XLMUSDT",
@@ -99,9 +87,9 @@
           "tp": 0.08508000000000002,
           "qty": 356.6650152314682,
           "since": "2026-12-28T12:01",
-          "currentPrice": 0.11033,
-          "unrealizedPct": -0.53,
-          "unrealizedPnl": -0.2
+          "currentPrice": 0.11192,
+          "unrealizedPct": -1.98,
+          "unrealizedPnl": -0.76
         },
         {
           "symbol": "FETUSDT",
@@ -111,9 +99,9 @@
           "tp": 0.044570000000000026,
           "qty": 324.48956630597405,
           "since": "2026-12-30T20:00",
-          "currentPrice": 0.07458,
-          "unrealizedPct": -4.35,
-          "unrealizedPnl": -1
+          "currentPrice": 0.07566,
+          "unrealizedPct": -5.86,
+          "unrealizedPnl": -1.34
         }
       ]
     }
