@@ -1,6 +1,6 @@
 {
-  "reportDate": "2027-01-01",
-  "generatedAt": "2027-01-01T23:45:38.300Z",
+  "reportDate": "2027-01-02",
+  "generatedAt": "2027-01-02T00:00:58.522Z",
   "balance": {
     "totalEq": 81.921,
     "availBal": 81.921,
@@ -59,12 +59,12 @@
         "totalPnl": "16.8400"
       },
       "balance": {
-        "totalEq": 218.1104,
-        "availBal": 170.3537,
-        "frozenBal": 47.7567
+        "totalEq": 218.1858,
+        "availBal": 159.3491,
+        "frozenBal": 58.8367
       },
-      "totalUnrealizedPnl": 3.67,
-      "returnPct": 9.06,
+      "totalUnrealizedPnl": 3.77,
+      "returnPct": 9.09,
       "baseUsd": 200,
       "openPositions": [
         {
@@ -75,21 +75,21 @@
           "tp": 0.08508000000000002,
           "qty": 356.6650152314682,
           "since": "2026-12-28T12:01",
-          "currentPrice": 0.10435,
-          "unrealizedPct": 4.92,
-          "unrealizedPnl": 1.89
+          "currentPrice": 0.10441,
+          "unrealizedPct": 4.87,
+          "unrealizedPnl": 1.87
         },
         {
           "symbol": "FETUSDT",
           "side": "short",
           "entry": 0.07147,
-          "sl": 0.08492,
+          "sl": 0.08358,
           "tp": 0.044570000000000026,
           "qty": 324.48956630597405,
           "since": "2026-12-30T20:00",
-          "currentPrice": 0.07003,
-          "unrealizedPct": 2.01,
-          "unrealizedPnl": 0.46
+          "currentPrice": 0.06959,
+          "unrealizedPct": 2.63,
+          "unrealizedPnl": 0.6
         },
         {
           "symbol": "HBARUSDT",
@@ -99,21 +99,33 @@
           "tp": 0.03373,
           "qty": 868.9841649448476,
           "since": "2026-12-31T16:00",
-          "currentPrice": 0.04202,
-          "unrealizedPct": 3.31,
-          "unrealizedPnl": 1.24
+          "currentPrice": 0.04204,
+          "unrealizedPct": 3.27,
+          "unrealizedPnl": 1.22
         },
         {
           "symbol": "SHIBUSDT",
           "side": "short",
           "entry": 0.000002936,
-          "sl": 0.000003325,
+          "sl": 0.000003299,
           "tp": 0.0000022059999999999997,
           "qty": 11555392.649132555,
           "since": "2026-12-31T16:00",
-          "currentPrice": 0.000002929,
-          "unrealizedPct": 0.24,
-          "unrealizedPnl": 0.08
+          "currentPrice": 0.00000293,
+          "unrealizedPct": 0.2,
+          "unrealizedPnl": 0.07
+        },
+        {
+          "symbol": "AVAXUSDT",
+          "side": "short",
+          "entry": 5.404,
+          "sl": 6.12,
+          "tp": 4.005,
+          "qty": 6.180739644056502,
+          "since": "2027-01-02T00:00",
+          "currentPrice": 5.403,
+          "unrealizedPct": 0.02,
+          "unrealizedPnl": 0.01
         }
       ]
     }
